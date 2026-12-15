@@ -3,6 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+.offer-bar{
+    background-color: #202820;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.offer-bar span{
+    color: #d4a24c;
+}
 header{
     display: flex;
     padding: 15px;
@@ -16,7 +28,27 @@ nav{
 }
 nav a{
     text-decoration: none;
+    position: relative;
     color: black;
+    transition: color 0.2s ease;
+}
+nav a:hover{
+    color:#d46a32;
+}
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: #d46a32;
+    transform: scaleX(0);
+    transform-origin:center ;
+    transition:transform 0.3s ease;
+}
+nav a:hover::after{
+    transform: scaleX(1);
 }
 header button{
     background-color: #6B3E26;
@@ -25,11 +57,11 @@ header button{
     border-radius: 5px;
     cursor: pointer;
     border: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }  
 header button:hover{
     background-color: black;
     color: white;
-    transition: 0.4s;
 }
 main{
     background-color: #F5F0E8;
@@ -68,6 +100,14 @@ section img{
 .product{
     max-width: 400px;
     width: 45%;
+    transition: transform 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0, 0,0,0.12);
+    background-color: liwhite;
+    border-radius: 6px;
+    padding-bottom: 15px;
+}
+.product:hover{
+    transform: translateY(-5px);
 }
 .card{
     width: 100%;
@@ -91,6 +131,7 @@ transform: scale(1.15);
     font-size: 20px;
     font-weight: bold;
 }
+
 section button{
 padding: 10px 15px;
 background-color: chocolate;
@@ -117,5 +158,10 @@ footer{
     section{ padding: 40px 20px; }
     .jackets{ flex-direction: column; align-items: center; gap: 40px; }
     .product{ width: 100%; }
+    a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #d4a24c;
+  outline-offset: 3px;
+}
 }
 
