@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    padding: 15px;
+    align-items: center;
+    background-color: rgb(252, 231, 234);
+    justify-content: space-between;
+}
+nav{
+    display: flex;
+    gap: 25px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+}
+header button{
+    background-color: brown;
+    color: aliceblue;
+    padding: 15px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}  
+header button:hover{
+    background-color: black;
+    color: white;
+    transition: 0.4s;
+}
+main{
+    background-color: bisque;
+}
+section{
+    padding: 20px 80px 60px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+section h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+section p{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+
+section img{
+    height: auto;
+    width: 100%;
+    max-width: 600px;
+    border: none;
+    border-radius: 6px;
+    display: block;
+}
+.jackets{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+.product{
+    max-width: 400px;
+    width: 45%;
+}
+.card{
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 6px;   /* the corners now belong to the box */
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.card img:hover{
+transform: scale(1.15);
+}
+.product h3{
+    margin: 15px 0 5px;
+}
+.price{
+    font-size: 20px;
+    font-weight: bold;
+}
+section button{
+padding: 10px 15px;
+background-color: chocolate;
+color: white;
+border:none ;
+border-radius: 5px;
+cursor: pointer;
+transition: 0.4s;
+}
+section button:hover{
+    background-color: lightgreen;
+    color: black;
+    
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+}
+@media (max-width: 768px){
+    header{ flex-direction: column; gap: 15px; }
+    section{ padding: 40px 20px; }
+    .jackets{ flex-direction: column; align-items: center; gap: 40px; }
+    .product{ width: 100%; }
+}
+
