@@ -165,7 +165,7 @@ footer{
 
     background-image:
     linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-    url("herophoto.avif");
+    url("herophoto.jpg");
     background-size: cover;
     background-position: center;
 }
@@ -184,10 +184,13 @@ footer{
     section{ padding: 40px 20px; }
     .jackets{ flex-direction: column; align-items: center; gap: 40px; }
     .product{ width: 100%; }
+    .hero h2{font-size: 38px;}
+}
     a:focus-visible,
-button:focus-visible {
+    button:focus-visible {
   outline: 3px solid #d4a24c;
   outline-offset: 3px;
 }
-}
+
+
 
