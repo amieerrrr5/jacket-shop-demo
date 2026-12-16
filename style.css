@@ -7,7 +7,7 @@ header{
     display: flex;
     padding: 15px;
     align-items: center;
-    background-color: rgb(252, 231, 234);
+    background-color: #E5D6C3;
     justify-content: space-between;
 }
 nav{
@@ -19,7 +19,7 @@ nav a{
     color: black;
 }
 header button{
-    background-color: brown;
+    background-color: #6B3E26;
     color: aliceblue;
     padding: 15px 20px;
     border-radius: 5px;
@@ -32,7 +32,7 @@ header button:hover{
     transition: 0.4s;
 }
 main{
-    background-color: bisque;
+    background-color: #F5F0E8;
 }
 section{
     padding: 20px 80px 60px;
