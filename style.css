@@ -184,7 +184,7 @@ footer{
     section{ padding: 40px 20px; }
     .jackets{ flex-direction: column; align-items: center; gap: 40px; }
     .product{ width: 100%; }
-    .hero h2{font-size: 38px;}
+    .hero h2{font-size: 30px;}
 }
     a:focus-visible,
     button:focus-visible {
