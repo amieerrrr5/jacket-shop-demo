@@ -102,7 +102,7 @@ section img{
     width: 45%;
     transition: transform 0.4s ease;
     box-shadow: 0 4px 12px rgba(0, 0,0,0.12);
-    background-color: liwhite;
+    background-color: #fff;
     border-radius: 6px;
     padding-bottom: 15px;
 }
@@ -152,6 +152,32 @@ footer{
     text-align: center;
     padding: 20px;
     font-size: 20px;
+}
+.hero{
+    max-width: none;
+    min-height: 500px;
+    margin: 0;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    color: white;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("herophoto.avif");
+    background-size: cover;
+    background-position: center;
+}
+.hero-content{
+    max-width: 500px;
+    text-shadow: 2px 3px 4px rgba(125, 124, 124, 0.95);
+}
+.hero h2{
+    font-family: Georgia, 'Times New Roman', sans-serif;
+    font-size: 50px;
+    line-height: 1.15;
+    margin-bottom: 16px;
 }
 @media (max-width: 768px){
     header{ flex-direction: column; gap: 15px; }
