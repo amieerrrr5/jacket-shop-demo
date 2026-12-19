@@ -223,6 +223,39 @@ padding: 40px 20px;
 .contact-intro{
     padding-top:  48px; ;
 }
+.contact-form{
+    display:flex;
+    gap: 10px;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b7a38c;
+    border-radius: 6px;
+    font: inherit;
+}
+.contact-form input:focus,
+.contact-form textarea:focus{
+      border-color: #6B3E26;
+      outline: 2px solid #d4a24c;
+      outline-offset: 2px;
+}
+.contact-form button{
+    align-self: flex-start;
+    padding: 12px 24px;
+    background-color: #6B3E26;
+    color:wheat;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+.contact-form button:hover{
+    background-color: #4A2918;
+}
 footer{
     background-color: black;
     color: aliceblue;

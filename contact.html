@@ -16,8 +16,8 @@
         <h1>LOGO</h1>
         <nav >
             <a href="index.html">Home</a>
-            <a href="about.html">About</a>
             <a href="jackets.html">Jackets</a>
+            <a href="about.html">About</a>
             <a href="contact.html" aria-current="page">Contact</a>
         </nav>
          <button>Shop Now</button>
@@ -27,9 +27,23 @@
         <section class="contact-intro">
             <h2>Contact Us</h2>
             <p>Have a question about  our jackets? Get in touch.</p>
+
+         <form class="contact-form">
+            
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="messege">Your Messege</label>
+            <textarea id="messege" name="messege" rows="4"></textarea>
+
+            <button type="submit">Send Messege</button>
+
+        </form>
         </section>
-       
-    </main>
+        </main>
     <footer>&copy;2026 Logo Cart Join us and set the trend</footer>
 </body>
 </html>
